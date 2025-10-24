@@ -111,7 +111,7 @@ while running:
 
     # =============== MENU UTAMA ===============
     if menu:
-        draw_text("HINDARI TIKUS", font_big, WHITE, WIDTH // 2, HEIGHT // 2 - 100)
+        draw_text("HINDARI HALANGAN", font_big, WHITE, WIDTH // 2, HEIGHT // 2 - 100)
         draw_text("Tekan ENTER untuk Mulai", font_small, YELLOW, WIDTH // 2, HEIGHT // 2 + 20)
         pygame.display.update()
 
